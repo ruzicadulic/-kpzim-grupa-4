@@ -39,7 +39,7 @@ Sve potrebne datoteke nalaze se u mapi `data/`. Rad ne treba internet.
 | Emili Jamnić | crtanje oblika i ilustracija |
 | Ema Novosel | događaji miša |
 | Ružica Dulić | prozor platno i boje |
-Amalka  | pozadina |
+Amalka Novak | pozadina |
 
 ## Izvori, licence i atribucija
 - **Fontovi:** [naziv], [licenca, npr. SIL OFL], [poveznica]
@@ -47,7 +47,7 @@ Amalka  | pozadina |
 - **Tuđi kod ili tutorijali:** [izvor], [što je preuzeto ili prilagođeno]
 
 ## Korištenje AI alata
-za sad nije korišten AI
+Korišten AI pri pomaganju pisanju koda
 
 ## Licenca ovog rada
 svi materijali su za sad originalni
